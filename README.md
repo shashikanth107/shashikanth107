@@ -5,6 +5,7 @@ I'm a **Senior Solution Architect** and **Engineering Leader** with 14+ years of
 ---
 
 ### 🧠 What I Do
+- **Solution & Application Architecture:** Modernize enterprise systems with cutting-edge design principles — crafting highly scalable, reliable, and maintainable architectures using microservices, event-driven patterns, and distributed computing.
 - **Data Platform Modernization:** Architected multi-tenant lakehouse platforms using Spark, EMR, Hudi, Airflow, and S3, reducing ingestion time by 90%.  
 - **Cloud Transformation:** Migrated legacy data pipelines to AWS-native services, cutting operational costs by 60% and improving uptime to 99.9%.  
 - **Application Engineering:** Designed .NET Core APIs integrated with Kafka and RabbitMQ handling 10K+ requests/sec, enabling real-time analytics.  

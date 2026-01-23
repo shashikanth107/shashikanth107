@@ -30,6 +30,7 @@ I'm a **Senior Solution Architect** and **Engineering Leader** with 14+ years of
 ---
 
 ### 🎓 Certifications
+- Databricks Data Engineer
 - AWS Certified Solutions Architect  
 - Microsoft Certified Professional  
 - Microsoft Specialist in C# and Web Technologies  

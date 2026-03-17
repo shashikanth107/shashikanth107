@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shashi kanth Katukojuala  
 
-I'm a **Senior Solution Architect** and **Engineering Leader** with 14+ years of experience driving large-scale transformations across data, cloud, and application ecosystems. I specialize in building **modern data platforms, event-driven architectures, and scalable web systems** that bridge business goals and technology outcomes.
+I'm a **Engineering Manager** and **Technical Leader** with 15+ years of experience driving large-scale transformations across data, cloud, and application ecosystems. I specialize in building **modern data platforms, event-driven architectures, and scalable web systems** that bridge business goals and technology outcomes.
 
 ---
 
